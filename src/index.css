@@ -1,0 +1,787 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 1. Blue to Purple */
+body.theme-bluepurple {
+  background: linear-gradient(to right, #3b82f6, #8b5cf6);
+  color: #ffffff;
+}
+
+body.theme-bluepurple button,
+body.theme-bluepurple input,
+body.theme-bluepurple textarea,
+body.theme-bluepurple select,
+body.theme-bluepurple .themed-card {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  border: 1px solid #818cf8;
+}
+
+body.theme-bluepurple hr {
+  border-color: #a78bfa;
+}
+
+body.theme-bluepurple code {
+  background: #312e81;
+  color: #c7d2fe;
+}
+
+body.theme-bluepurple blockquote {
+  border-left: 4px solid #8b5cf6;
+  padding-left: 1rem;
+  color: #e0e7ff;
+}
+
+/* 2. Lime to Yellow */
+body.theme-limeyellow {
+  background: linear-gradient(to right, #84cc16, #fde047);
+  color: #1a1a1a;
+}
+
+body.theme-limeyellow button,
+body.theme-limeyellow input,
+body.theme-limeyellow textarea,
+body.theme-limeyellow select,
+body.theme-limeyellow .themed-card {
+  background-color: #ecfccb;
+  color: #1a1a1a;
+  border: 1px solid #bef264;
+}
+
+body.theme-limeyellow hr {
+  border-color: #d9f99d;
+}
+
+body.theme-limeyellow code {
+  background: #fef9c3;
+  color: #4d7c0f;
+}
+
+body.theme-limeyellow blockquote {
+  border-left: 4px solid #a3e635;
+  padding-left: 1rem;
+  color: #1a1a1a;
+}
+
+/* 3. Cyan to Pink */
+body.theme-cyanpink {
+  background: linear-gradient(to right, #67e8f9, #be185d);
+  color: #fdfdfd;
+}
+
+body.theme-cyanpink button,
+body.theme-cyanpink input,
+body.theme-cyanpink textarea,
+body.theme-cyanpink select,
+body.theme-cyanpink .themed-card {
+  background-color: #155e75;
+  color: #fdfdfd;
+  border: 1px solid #fb7185;
+}
+
+body.theme-cyanpink hr {
+  border-color: #ec4899;
+}
+
+body.theme-cyanpink code {
+  background: #164e63;
+  color: #f9a8d4;
+}
+
+body.theme-cyanpink blockquote {
+  border-left: 4px solid #be185d;
+  padding-left: 1rem;
+  color: #fdf2f8;
+}
+
+/* 4. Yellow to Rose */
+body.theme-yellowrose {
+  background: linear-gradient(to right, #fde047, #f43f5e);
+  color: #1f2937;
+}
+
+body.theme-yellowrose button,
+body.theme-yellowrose input,
+body.theme-yellowrose textarea,
+body.theme-yellowrose select,
+body.theme-yellowrose .themed-card {
+  background-color: #fff7ed;
+  color: #1f2937;
+  border: 1px solid #fb7185;
+}
+
+body.theme-yellowrose hr {
+  border-color: #fb7185;
+}
+
+body.theme-yellowrose code {
+  background: #fef3c7;
+  color: #be123c;
+}
+
+body.theme-yellowrose blockquote {
+  border-left: 4px solid #f43f5e;
+  padding-left: 1rem;
+  color: #1f2937;
+}
+
+/* 5. Purple to Pink */
+body.theme-purplepink {
+  background: linear-gradient(to right, #9333ea, #be185d);
+  color: #fdfdfd;
+}
+
+body.theme-purplepink button,
+body.theme-purplepink input,
+body.theme-purplepink textarea,
+body.theme-purplepink select,
+body.theme-purplepink .themed-card {
+  background-color: #5b21b6;
+  color: #fdfdfd;
+  border: 1px solid #f472b6;
+}
+
+body.theme-purplepink hr {
+  border-color: #e879f9;
+}
+
+body.theme-purplepink code {
+  background: #581c87;
+  color: #f9a8d4;
+}
+
+body.theme-purplepink blockquote {
+  border-left: 4px solid #be185d;
+  padding-left: 1rem;
+  color: #fdfdfd;
+}
+
+/* 6. Teal to Blue */
+body.theme-tealblue {
+  background: linear-gradient(to right, #2dd4bf, #3b82f6);
+  color: #fdfdfd;
+}
+
+body.theme-tealblue button,
+body.theme-tealblue input,
+body.theme-tealblue textarea,
+body.theme-tealblue select,
+body.theme-tealblue .themed-card {
+  background-color: #0f766e;
+  color: #fdfdfd;
+  border: 1px solid #60a5fa;
+}
+
+body.theme-tealblue hr {
+  border-color: #67e8f9;
+}
+
+body.theme-tealblue code {
+  background: #164e63;
+  color: #7dd3fc;
+}
+
+body.theme-tealblue blockquote {
+  border-left: 4px solid #3b82f6;
+  padding-left: 1rem;
+  color: #f0fdfa;
+}
+
+/* Excluded nav and footer from theming */
+
+
+/* 7. NeoDark Pulse (Default) */
+body.theme-neodarkpulse {
+  background: #030712;
+  font-family: "Oxanium", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  color: white;
+}
+
+body.theme-neodarkpulse h1,
+body.theme-neodarkpulse h2,
+body.theme-neodarkpulse h3,
+body.theme-neodarkpulse h4,
+body.theme-neodarkpulse h5,
+body.theme-neodarkpulse h6 {
+  font-family: "Orbitron", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+}
+
+body.theme-neodarkpulse ::selection {
+  background-color: orange;
+  color: black;
+}
+
+body.theme-neodarkpulse .custom-scrollbar::-webkit-scrollbar {
+  background-color: rgb(3, 16, 33);
+  height: 0.25rem;
+  width: 0.25rem;
+}
+
+body.theme-neodarkpulse .custom-scrollbar::-webkit-scrollbar-thumb {
+  background: linear-gradient(to right, #ff7b19, #fa0e5f);
+  border-radius: 2rem;
+  cursor: pointer;
+}
+
+body.theme-neodarkpulse .themed-card {
+  background-color: #111827; /* A dark but visible background */
+  color: #f9fafb; /* Light text for contrast */
+  border: 1px solid #374151; /* Subtle border */
+  box-shadow: 0 0 10px rgba(255, 122, 25, 0.3); /* Optional glowing edge */
+  border-radius: 0.5rem; /* Rounded corners */
+  padding: 1rem;
+}
+
+body.theme-neodarkpulse .themed-card:hover {
+  border-color: #fa0e5f;
+  box-shadow: 0 0 15px rgba(250, 14, 95, 0.4);
+  transition: all 0.3s ease;
+}
+
+
+body.theme-neodarkpulse .spinlogo {
+  animation: spin 10s linear infinite;
+}
+
+
+body {
+  background: #030712;
+  font-family: "Oxanium", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Orbitron", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+}
+
+::selection {
+  background-color: orange;
+  color: black;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  background-color: rgb(3, 16, 33);
+  height: 0.25rem;
+  width: 0.25rem;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: linear-gradient(to right, #ff7b19, #fa0e5f);
+  border-radius: 2rem;
+  cursor: pointer;
+}
+
+.spinlogo {
+  animation: spin 10s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.light body {
+  background: #f8fafc;
+  color: #111827;
+}
+
+.light h1, .light h2, .light h3, .light h4, .light h5, .light h6 {
+  color: #111827;
+}
+
+.light ::selection {
+  background-color: #ffb347;
+  color: #000000;
+}
+
+.light .custom-scrollbar::-webkit-scrollbar {
+  background-color: #e2e8f0;
+}
+
+.light .custom-scrollbar::-webkit-scrollbar-thumb {
+  background: linear-gradient(to right, #f97316, #db2777);
+}
+/* ___14-04-2025- */
+body.theme-bluepurple .bg-themes-card {
+  background-color: #1e3a8a;
+  color: #ffffff;
+}
+
+body.theme-limeyellow .bg-themes-card {
+  background-color: #ecfccb;
+  color: #1a1a1a;
+}
+
+body.theme-cyanpink .bg-themes-card {
+  background-color: #155e75;
+  color: #fdfdfd;
+}
+
+body.theme-yellowrose .bg-themes-card {
+  background-color: #fff7ed;
+  color: #1f2937;
+}
+
+body.theme-purplepink .bg-themes-card {
+  background-color: #5b21b6;
+  color: #fdfdfd;
+}
+
+body.theme-tealblue .bg-themes-card {
+  background-color: #0f766e;
+  color: #fdfdfd;
+}
+
+body.theme-neodarkpulse .bg-themes-card {
+  background-color: #111827;
+  color: #f9fafb;
+}
+
+body.theme-neodarkpulse .themed-text,
+body.theme-neodarkpulse .themed-subtext {
+  color: #f9fafb;
+}
+
+body.theme-neodarkpulse .themed-label {
+  color: #fa0e5f;
+}
+/* Default fallback */
+.tg-heading {
+  color: #f4f4f5;
+}
+
+.tg-subtext {
+  color: #9ca3af;
+}
+
+.tg-card {
+  background-color: #0f172a;
+}
+
+/* Theme: Blue Purple */
+body.theme-bluepurple .tg-heading {
+  color: #dbeafe;
+}
+
+body.theme-bluepurple .tg-subtext {
+  color: #bfdbfe;
+}
+
+body.theme-bluepurple .tg-card {
+  background-color: #1e3a8a;
+}
+
+/* Theme: Lime Yellow */
+body.theme-limeyellow .tg-heading {
+  color: #3f6212;
+}
+
+body.theme-limeyellow .tg-subtext {
+  color: #365314;
+}
+
+body.theme-limeyellow .tg-card {
+  background-color: #ecfccb;
+}
+
+/* Theme: Cyan Pink */
+body.theme-cyanpink .tg-heading {
+  color: #ccfbf1;
+}
+
+body.theme-cyanpink .tg-subtext {
+  color: #99f6e4;
+}
+
+body.theme-cyanpink .tg-card {
+  background-color: #164e63;
+}
+
+/* Theme: Yellow Rose */
+body.theme-yellowrose .tg-heading {
+  color: #713f12;
+}
+
+body.theme-yellowrose .tg-subtext {
+  color: #78350f;
+}
+
+body.theme-yellowrose .tg-card {
+  background-color: #fff7ed;
+}
+
+/* Theme: Purple Pink */
+body.theme-purplepink .tg-heading {
+  color: #f5d0fe;
+}
+
+body.theme-purplepink .tg-subtext {
+  color: #e9d5ff;
+}
+
+body.theme-purplepink .tg-card {
+  background-color: #5b21b6;
+}
+
+/* Theme: Teal Blue */
+body.theme-tealblue .tg-heading {
+  color: #99f6e4;
+}
+
+body.theme-tealblue .tg-subtext {
+  color: #67e8f9;
+}
+
+body.theme-tealblue .tg-card {
+  background-color: #0f766e;
+}
+
+/* Theme: Neo Dark Pulse */
+body.theme-neodarkpulse .tg-heading {
+  color: #f9fafb;
+}
+
+body.theme-neodarkpulse .tg-subtext {
+  color: #d1d5db;
+}
+
+body.theme-neodarkpulse .tg-card {
+  background-color: #111827;
+}
+/* Default (Dark) */
+.tg-faq-heading {
+  color: #f4f4f5;
+}
+.tg-faq-question {
+  color: #e4e4e7;
+}
+.tg-faq-answer {
+  color: #9ca3af;
+}
+.tg-faq-box {
+  background-color: #1f2937;
+  border: 1px solid #374151;
+}
+
+/* Theme: Blue Purple */
+body.theme-bluepurple .tg-faq-heading {
+  color: #dbeafe;
+}
+body.theme-bluepurple .tg-faq-question {
+  color: #bfdbfe;
+}
+body.theme-bluepurple .tg-faq-answer {
+  color: #93c5fd;
+}
+body.theme-bluepurple .tg-faq-box {
+  background-color: #1e3a8a;
+  border-color: #3b82f6;
+}
+
+/* Theme: Yellow Rose */
+body.theme-yellowrose .tg-faq-heading {
+  color: #713f12;
+}
+body.theme-yellowrose .tg-faq-question {
+  color: #854d0e;
+}
+body.theme-yellowrose .tg-faq-answer {
+  color: #78350f;
+}
+body.theme-yellowrose .tg-faq-box {
+  background-color: #fff7ed;
+  border-color: #fed7aa;
+}
+
+/* Theme: Cyan Pink */
+body.theme-cyanpink .tg-faq-heading {
+  color: #a5f3fc;
+}
+body.theme-cyanpink .tg-faq-question {
+  color: #67e8f9;
+}
+body.theme-cyanpink .tg-faq-answer {
+  color: #22d3ee;
+}
+body.theme-cyanpink .tg-faq-box {
+  background-color: #164e63;
+  border-color: #0e7490;
+}
+
+/* Theme: Purple Pink */
+body.theme-purplepink .tg-faq-heading {
+  color: #f5d0fe;
+}
+body.theme-purplepink .tg-faq-question {
+  color: #e9d5ff;
+}
+body.theme-purplepink .tg-faq-answer {
+  color: #d8b4fe;
+}
+body.theme-purplepink .tg-faq-box {
+  background-color: #5b21b6;
+  border-color: #9333ea;
+}
+
+/* Theme: Teal Blue */
+body.theme-tealblue .tg-faq-heading {
+  color: #ccfbf1;
+}
+body.theme-tealblue .tg-faq-question {
+  color: #99f6e4;
+}
+body.theme-tealblue .tg-faq-answer {
+  color: #5eead4;
+}
+body.theme-tealblue .tg-faq-box {
+  background-color: #0f766e;
+  border-color: #2dd4bf;
+}
+
+/* Theme: Neo Dark Pulse */
+body.theme-neodarkpulse .tg-faq-heading {
+  color: #f9fafb;
+}
+body.theme-neodarkpulse .tg-faq-question {
+  color: #e5e7eb;
+}
+body.theme-neodarkpulse .tg-faq-answer {
+  color: #d1d5db;
+}
+body.theme-neodarkpulse .tg-faq-box {
+  background-color: #111827;
+  border-color: #1f2937;
+}
+/* Default (Dark) */
+.tg-join-outer {
+  background: linear-gradient(to right, #111827, #1f2937);
+}
+.tg-join-box {
+  background-color: #000000;
+}
+.tg-join-heading {
+  color: #f9fafb;
+}
+.tg-join-text {
+  color: #6b7280;
+}
+.tg-join-button {
+  background: linear-gradient(to right, #6366f1, #8b5cf6);
+  color: #ffffff;
+}
+
+/* Theme: Blue Purple */
+body.theme-bluepurple .tg-join-outer {
+  background: linear-gradient(to right, #1e3a8a, #6366f1);
+}
+body.theme-bluepurple .tg-join-box {
+  background-color: #1e293b;
+}
+body.theme-bluepurple .tg-join-heading {
+  color: #dbeafe;
+}
+body.theme-bluepurple .tg-join-text {
+  color: #93c5fd;
+}
+body.theme-bluepurple .tg-join-button {
+  background: linear-gradient(to right, #3b82f6, #6366f1);
+}
+
+/* Theme: Yellow Rose */
+body.theme-yellowrose .tg-join-outer {
+  background: linear-gradient(to right, #fef3c7, #fcd34d);
+}
+body.theme-yellowrose .tg-join-box {
+  background-color: #fff7ed;
+}
+body.theme-yellowrose .tg-join-heading {
+  color: #78350f;
+}
+body.theme-yellowrose .tg-join-text {
+  color: #92400e;
+}
+body.theme-yellowrose .tg-join-button {
+  background: linear-gradient(to right, #fbbf24, #f59e0b);
+}
+
+/* Theme: Cyan Pink */
+body.theme-cyanpink .tg-join-outer {
+  background: linear-gradient(to right, #22d3ee, #ec4899);
+}
+body.theme-cyanpink .tg-join-box {
+  background-color: #0f172a;
+}
+body.theme-cyanpink .tg-join-heading {
+  color: #a5f3fc;
+}
+body.theme-cyanpink .tg-join-text {
+  color: #f9a8d4;
+}
+body.theme-cyanpink .tg-join-button {
+  background: linear-gradient(to right, #06b6d4, #db2777);
+}
+
+/* Theme: Purple Pink */
+body.theme-purplepink .tg-join-outer {
+  background: linear-gradient(to right, #a855f7, #f472b6);
+}
+body.theme-purplepink .tg-join-box {
+  background-color: #3b0764;
+}
+body.theme-purplepink .tg-join-heading {
+  color: #fce7f3;
+}
+body.theme-purplepink .tg-join-text {
+  color: #f9a8d4;
+}
+body.theme-purplepink .tg-join-button {
+  background: linear-gradient(to right, #d946ef, #ec4899);
+}
+
+/* Theme: Teal Blue */
+body.theme-tealblue .tg-join-outer {
+  background: linear-gradient(to right, #0d9488, #3b82f6);
+}
+body.theme-tealblue .tg-join-box {
+  background-color: #0f766e;
+}
+body.theme-tealblue .tg-join-heading {
+  color: #ccfbf1;
+}
+body.theme-tealblue .tg-join-text {
+  color: #99f6e4;
+}
+body.theme-tealblue .tg-join-button {
+  background: linear-gradient(to right, #14b8a6, #2563eb);
+}
+
+/* Theme: Neo Dark Pulse */
+body.theme-neodarkpulse .tg-join-outer {
+  background: linear-gradient(to right, #111827, #000000);
+}
+body.theme-neodarkpulse .tg-join-box {
+  background-color: #111827;
+}
+body.theme-neodarkpulse .tg-join-heading {
+  color: #e5e7eb;
+}
+body.theme-neodarkpulse .tg-join-text {
+  color: #9ca3af;
+}
+body.theme-neodarkpulse .tg-join-button {
+  background: linear-gradient(to right, #6d28d9, #9333ea);
+  color: white;
+}
+/* Default Theme */
+.tg-imgswitch-container {
+  background-color: #111827;
+}
+.tg-imgswitch-left img {
+  border: 4px solid #1f2937;
+}
+.tg-imgswitch-card {
+  background-color: #1f2937;
+  border-left: 4px solid transparent;
+}
+.tg-imgswitch-title {
+  color: #f9fafb;
+}
+.tg-imgswitch-desc {
+  color: #9ca3af;
+}
+
+/* Theme: Blue Purple */
+body.theme-bluepurple .tg-imgswitch-container {
+  background-color: #1e3a8a;
+}
+body.theme-bluepurple .tg-imgswitch-left img {
+  border-color: #6366f1;
+}
+body.theme-bluepurple .tg-imgswitch-card {
+  background-color: #312e81;
+}
+body.theme-bluepurple .tg-imgswitch-title {
+  color: #dbeafe;
+}
+body.theme-bluepurple .tg-imgswitch-desc {
+  color: #bfdbfe;
+}
+body.theme-bluepurple .tg-imgswitch-card:hover {
+  border-left-color: #6366f1;
+}
+
+/* Theme: Yellow Rose */
+body.theme-yellowrose .tg-imgswitch-container {
+  background-color: #fef3c7;
+}
+body.theme-yellowrose .tg-imgswitch-left img {
+  border-color: #facc15;
+}
+body.theme-yellowrose .tg-imgswitch-card {
+  background-color: #fcd34d;
+}
+body.theme-yellowrose .tg-imgswitch-title {
+  color: #78350f;
+}
+body.theme-yellowrose .tg-imgswitch-desc {
+  color: #92400e;
+}
+body.theme-yellowrose .tg-imgswitch-card:hover {
+  border-left-color: #fbbf24;
+}
+
+/* Theme: Cyan Pink */
+body.theme-cyanpink .tg-imgswitch-container {
+  background-color: #0e7490;
+}
+body.theme-cyanpink .tg-imgswitch-left img {
+  border-color: #ec4899;
+}
+body.theme-cyanpink .tg-imgswitch-card {
+  background-color: #0f172a;
+}
+body.theme-cyanpink .tg-imgswitch-title {
+  color: #a5f3fc;
+}
+body.theme-cyanpink .tg-imgswitch-desc {
+  color: #f9a8d4;
+}
+body.theme-cyanpink .tg-imgswitch-card:hover {
+  border-left-color: #ec4899;
+}
+
+/* Theme: Neo Dark Pulse */
+body.theme-neodarkpulse .tg-imgswitch-container {
+  background-color: #0b0f1c;
+}
+body.theme-neodarkpulse .tg-imgswitch-left img {
+  border-color: #6d28d9;
+}
+body.theme-neodarkpulse .tg-imgswitch-card {
+  background-color: #111827;
+}
+body.theme-neodarkpulse .tg-imgswitch-title {
+  color: #e5e7eb;
+}
+body.theme-neodarkpulse .tg-imgswitch-desc {
+  color: #9ca3af;
+}
+body.theme-neodarkpulse .tg-imgswitch-card:hover {
+  border-left-color: #9333ea;
+}
